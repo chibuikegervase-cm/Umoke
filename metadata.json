@@ -1,0 +1,6 @@
+{
+  "name": "PitchCrown",
+  "description": "100% offline 3D football management and career simulator with global leagues, local crests and flags, youth scouting, legacy academy kids, ranked active/retired leaderboards, autonomous AI clubs, and playable 3D matches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
